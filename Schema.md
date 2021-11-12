@@ -13,6 +13,7 @@
 * index on `session_token, unique: true`
 
 # `movies`
+
 | column name | data type  | details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
@@ -44,9 +45,14 @@
 |---|---|---|
 | id  | integer  | not null, primary key  |
 |  movie_id | integer  | not null, indexed  |
-| genre_id  | integer  | not null, indexed  |
+| theme_id | integer  | not null, indexed  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+
+* index on `movie_id`
+* index on `theme_id`
+* `theme_id` references `theme`
+* `movie_id` references `movies`
 
 
 ## `watchlist`
