@@ -13,3 +13,43 @@
 * index on `session_token, unique: true`
 
 # `movies`
+| column name | data type  | details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+|  title | string  | not null, indexed  |
+| description  | text  | not null  |
+| runtime  | string  | not null  |
+| rating  | string  | not null  |
+| likes  | integer  | not null  |
+| year  | integer  | not null  |
+| created_at  | datetime  | not null  |
+| updated_at | datetime  | not null  |
+
+* index on `title`
+
+## `themes`
+
+| column name | data type  | details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+|  name | string  | not null, indexed  |
+| created_at | datetime| not null  |
+| updated_at | datetime  | not null  |
+
+* index on `name`
+
+## `tags` 
+
+| column name | data type  | details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+|  movie_id | integer  | not null, indexed  |
+| genre_id  | integer  | not null, indexed  |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  |
+
+
+## `tags` 
+
+
+
