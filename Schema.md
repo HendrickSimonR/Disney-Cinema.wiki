@@ -49,7 +49,18 @@
 | updated_at  | datetime  | not null  |
 
 
-## `tags` 
+## `watchlist`
 
+| column name | data type  | details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+|  movie_id | integer  | not null, indexed  |
+| user_id| integer  | not null, indexed  |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  | 
 
+* index on `movie_id`
+* index on `user_id`
+* `user_id` references `users`
+* `movie_id` references `movies`
 
