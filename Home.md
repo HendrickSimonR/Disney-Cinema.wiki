@@ -1,5 +1,7 @@
 ## Welcome to the DisFlix wiki!
 
+This website is a clone of Netflix, but Disney-themed!
+
 ###  [DisFlix Website](disneyplus.com)
 
 * [MVP List](https://github.com/HendrickSimonR/DisFlix/wiki/MVP-List)
