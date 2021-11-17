@@ -7,6 +7,6 @@ This website is a clone of Netflix, but Disney-themed!
 * [MVP List](https://github.com/HendrickSimonR/DisFlix/wiki/MVP-List)
 * [Sample State](https://github.com/HendrickSimonR/DisFlix/wiki/Sample-State)
 * [Schema](https://github.com/HendrickSimonR/DisFlix/wiki/Schema)
-* [Frontend Routes](github.com)
+* [Frontend Routes](https://github.com/HendrickSimonR/DisFlix/wiki/Frontend-Routes)
 * [Backend Routes](github.com)
 
