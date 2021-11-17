@@ -1,4 +1,5 @@
-`````{
+`````
+{
   entities: {
     themes: {
       1: {
@@ -67,4 +68,5 @@
     commentForm: ["Comment cannot be blank"],
   },
   session: { currentUserId: 25 }
-}`````
+}
+`````
