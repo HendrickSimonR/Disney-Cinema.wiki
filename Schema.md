@@ -9,6 +9,7 @@
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  |  not null 
 
+* `has_one watchlist`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
@@ -17,18 +18,18 @@
 | column name | data type  | details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-|  title | string  | not null, indexed  |
+| title | string  | not null, indexed  |
 | description  | text  | not null  |
 | runtime  | string  | not null  |
-| rating  | string  | not null  |
-| likes  | integer  | not null  |
+| brand_id | string  | not null  |
 | year  | integer  | not null  |
 | created_at  | datetime  | not null  |
 | updated_at | datetime  | not null  |
 
 * index on `title`
+* `brand_id` references `brands`
 
-## `themes`
+## `brands`
 
 | column name | data type  | details  |
 |---|---|---|
@@ -38,49 +39,39 @@
 | updated_at | datetime  | not null  |
 
 * index on `name`
+* `has_many movies`
 
 ## `watchlist`
 
 | column name | data type  | details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-|  movie_id | integer  | not null, indexed  |
-| user_id| integer  | not null, indexed  |
+| movie_id | integer  | not null, indexed  |
+| user_id | integer  | not null, indexed  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  | 
 
+* `belongs_to user`
 * index on `movie_id`
-* index on `user_id`
+* index on `user_id, unique: true`
 * `user_id` references `users`
 * `movie_id` references `movies`
 
-
-## `tags` 
-
-| column name | data type  | details  |
-|---|---|---|
-| id  | integer  | not null, primary key  |
-|  movie_id | integer  | not null, indexed  |
-| theme_id | integer  | not null, indexed  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
-
-* index on `movie_id`
-* index on `theme_id`
-* `theme_id` references `theme`
-* `movie_id` references `movies`
+## BONUS
 
 ## `comments` 
 
 | column name | data type  | details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-|  comment | text | not null |
+| user_id  | integer  | not null, indexed  |
+| comment | text | not null |
 | movie_id | integer  | not null, indexed  |
 | likes | integer  | not null  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
+* `belongs_to user`
 * index on `movie_id`
 * `movie_id` references `movies`
 
