@@ -30,17 +30,26 @@
         1: {
            id: 1, 
            title: "The Little Mermaid",
-           brandId: 1
+           description: "A mermaid princess longs for a life beyond the ocean.",
+           brandId: 1,
+           runtime: "80 minutes",
+           year: 1989
         }, 
         2: {
            id: 2, 
-           title: "Monsters Inc",
-           brandId: 2
+           title: "Monsters, Inc",
+           description: "A pair of professional scarers have a change of heart when they meet a little girl.",
+           brandId: 2,
+           runtime: "100 minutes",
+           year: 2001
         },
         3: {
            id: 3, 
            title: "Avengers: Infinity War",
-           themeId: 3
+           brandId: 3,
+           description: "The fate of the universe is at stake when Thanos searches for the Infinity Stones."
+           runtime: "160 minutes",
+           year: 2018
         }
     }
   },
