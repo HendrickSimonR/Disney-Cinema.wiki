@@ -1,6 +1,6 @@
 # MVP List
 
-DisFlix is a Netflix clone incorporating elements from the Disney Plus UI. Additional features will allow users to comment and communicate with other viewers. 
+DisFlix is a Netflix clone incorporating elements from the Disney Plus user interface. Bonus features will allow users to comment on movies and search for a specific movie. 
 
 ### 1. Hosting on Heroku (11/19/2021)
 
