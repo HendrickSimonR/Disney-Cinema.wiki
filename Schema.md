@@ -44,7 +44,7 @@
 * index on `name`
 * `has_many movies`
 
-## `watchlist_list`
+## `watchlist_movies`
 
 | column name | data type  | details  |
 |---|---|---|
