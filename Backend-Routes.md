@@ -1,17 +1,22 @@
 # HTML
-GET / StaticPagesController#root
+* `GET / → StaticPagesController#root`
+
 # API Endpoints
 
-## `users`
-POST /api/users - sign up
+### `users`
+* `POST /api/users` → 'Api::UsersController#create" - create new user (sign up)
+* `GET /api/users/:id` → 'Api::UsersController#show" - return user details 
 
-## `session`
-POST /api/session - log in
-DELETE /api/session - log out
+### `session`
+* `POST /api/session` → `Api::SessionsController#create` - create new session (login)
+* `DELETE /api/session` → `Api::SessionsController#destroy` - delete session (logout)
 
-## `movies`
-GET /api/movies - returns movies
-GET /api/movies/:id - returns movie
+### `movies`
+* `GET /api/movies` → `Api::MoviesController#index` - returns movies
+* `GET /api/movies/:id` → `Api::MoviesController#show` - returns movie
 
-## `brands`
-GET /api/brand/:id - returns movies in given brand
+### `brands`
+* `GET /api/brand/:id` → `Api::BrandsController#show` - returns movies in given brand
+
+### `watchlist_items`
+* `GET /api/watchlist_items/:user_id` → `Api::WatchlistItemsController#show` - returns movies saved by the current user 
