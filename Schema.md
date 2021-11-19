@@ -20,12 +20,15 @@
 | id  | integer  | not null, primary key  |
 | title | string  | not null, indexed  |
 | description  | text  | not null  |
+| video_url | string  | not null  |
+| rating | string  | not null |
 | runtime  | string  | not null  |
 | brand_id | string  | not null  |
 | year  | integer  | not null  |
 | created_at  | datetime  | not null  |
 | updated_at | datetime  | not null  |
 
+* `belongs_to` brands
 * index on `title`
 * `brand_id` references `brands`
 
@@ -41,7 +44,7 @@
 * index on `name`
 * `has_many movies`
 
-## `watchlist`
+## `watchlist_list`
 
 | column name | data type  | details  |
 |---|---|---|
@@ -53,9 +56,10 @@
 
 * `belongs_to user`
 * index on `movie_id`
-* index on `user_id, unique: true`
+* index on `[user_id, movie_id], unique: true`
 * `user_id` references `users`
 * `movie_id` references `movies`
+
 
 ## BONUS
 
