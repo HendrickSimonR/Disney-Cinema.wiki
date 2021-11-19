@@ -33,7 +33,8 @@
            description: "A mermaid princess longs for a life beyond the ocean.",
            brandId: 1,
            runtime: "80 minutes",
-           year: 1989
+           year: 1989,
+           rating: "PG"
         }, 
         2: {
            id: 2, 
@@ -41,7 +42,8 @@
            description: "A pair of professional scarers have a change of heart when they meet a little girl.",
            brandId: 2,
            runtime: "100 minutes",
-           year: 2001
+           year: 2001,
+           rating: "PG"
         },
         3: {
            id: 3, 
@@ -49,7 +51,8 @@
            brandId: 3,
            description: "The fate of the universe is at stake when Thanos searches for the Infinity Stones."
            runtime: "160 minutes",
-           year: 2018
+           year: 2018,
+           rating: "PG-13"
         }
     }
   },
