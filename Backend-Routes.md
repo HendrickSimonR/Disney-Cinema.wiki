@@ -5,7 +5,7 @@
 
 ### `users`
 * `POST /api/users` → 'Api::UsersController#create" - create new user (sign up)
-* `GET /api/users/:id` → 'Api::UsersController#show" - return user details 
+* `GET /api/users/:id` → 'Api::UsersController#show" - return user details (username, profile picture)
 
 ### `session`
 * `POST /api/session` → `Api::SessionsController#create` - create new session (login)
