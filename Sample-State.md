@@ -18,11 +18,13 @@
     users: {
       11: {
         id: 11,
-        username: "Hercules",       
+        username: "Hercules",
+        watchlist_movies: [1, 2, 3, 5]
       },
       25: {
         id: 25,
         username: "Scarlet_Witch",
+        watchlist_movies: [3, 7, 10, 12],
         imgUrl: "https://64.media.tumblr.com/80811acd605f8602ee7e08496b6e3909/bf85c3e978676939-cb/s1280x1920/82036717f76fe214b77350898d17ce5ce38cf3b4.jpg"
       }
     },
