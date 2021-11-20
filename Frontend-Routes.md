@@ -25,11 +25,5 @@
 * ````` /brand/:brandId `````
    * ````` NavBar `````
    * ````` AutoPlayer `````
-   * ````` moviesByBrand `````
-
-* ````` /user/:userId ````` 
-   * ````` NavBar ````` 
-   * ````` Username `````
-   * ````` ProfileImage ````` 
-     
-   
+   * ````` MovieList `````
+       * ````` Movie`````  
