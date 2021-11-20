@@ -1,11 +1,11 @@
 
-* ````` / `````
-   * ````` LoginPage ````` ( `````AuthRoute ````` )
-       * ````` LoginForm `````    
-
-   * ````` Signup Link `````    
-* ````` /signup ````` ( `````AuthRoute ````` )
+* ````` / ````` ( `````AuthRoute ````` )
    * ````` Signup Form `````    
+
+  
+* ````` /login````` ( `````AuthRoute ````` )
+   * ````` LoginPage ````` 
+       * ````` LoginForm ````
 
 * ````` /browse````` (````` ProtectedRoute `````)
    * ````` NavBar `````
