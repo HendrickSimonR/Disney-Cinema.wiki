@@ -2,12 +2,12 @@
 
 | column name  | data type  |  details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| username  | string  | not null, indexed, unique  |
-| password_digest  | string  | not null  |
-| session_token  | string  | not null, indexed, unique  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  |  not null 
+| `id`  | integer  | not null, primary key  |
+| `username`  | string  | not null, indexed, unique  |
+| `password_digest`  | string  | not null  |
+| `session_token`  | string  | not null, indexed, unique  |
+| `created_at` | datetime  | not null  |
+| `updated_at`  | datetime  |  not null 
 
 * `has_one watchlist`
 * index on `username, unique: true`
@@ -17,16 +17,16 @@
 
 | column name | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| title | string  | not null, indexed  |
-| description  | text  | not null  |
-| video_url | string  | not null  |
-| rating | string  | not null |
-| runtime  | string  | not null  |
-| brand_id | string  | not null  |
-| year  | integer  | not null  |
-| created_at  | datetime  | not null  |
-| updated_at | datetime  | not null  |
+| `id`  | integer  | not null, primary key  |
+| `title` | string  | not null, indexed  |
+| `description`  | text  | not null  |
+| `video_url` | string  | not null  |
+| `rating` | string  | not null |
+| `runtime`  | string  | not null  |
+| `brand_id` | string  | not null  |
+| `year`  | integer  | not null  |
+| `created_at`  | datetime  | not null  |
+| `updated_at` | datetime  | not null  |
 
 * `belongs_to` brands
 * index on `title`
@@ -36,10 +36,10 @@
 
 | column name | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-|  name | string  | not null, indexed  |
-| created_at | datetime| not null  |
-| updated_at | datetime  | not null  |
+| `id`  | integer  | not null, primary key  |
+|  `name` | string  | not null, indexed  |
+| `created_at` | datetime| not null  |
+| `updated_at` | datetime  | not null  |
 
 * index on `name`
 * `has_many movies`
@@ -48,11 +48,11 @@
 
 | column name | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| movie_id | integer  | not null, indexed  |
-| user_id | integer  | not null, indexed  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  | 
+| `id`  | integer  | not null, primary key  |
+| `movie_id` | integer  | not null, indexed  |
+| `user_id` | integer  | not null, indexed  |
+| `created_at`  | datetime  | not null  |
+| `updated_at`  | datetime  | not null  | 
 
 * `belongs_to user`
 * index on `movie_id`
@@ -67,13 +67,13 @@
 
 | column name | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed  |
-| comment | text | not null |
-| movie_id | integer  | not null, indexed  |
-| likes | integer  | not null  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
+| `id`  | integer  | not null, primary key  |
+| `user_id`  | integer  | not null, indexed  |
+| `comment` | text | not null |
+| `movie_id` | integer  | not null, indexed  |
+| `likes` | integer  | not null  |
+| `created_at`  | datetime  | not null  |
+| `updated_at`  | datetime  | not null  |
 
 * `belongs_to user`
 * index on `movie_id`
