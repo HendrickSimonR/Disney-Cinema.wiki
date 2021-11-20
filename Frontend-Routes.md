@@ -1,13 +1,13 @@
 
-* ````` / ````` ( `````AuthRoute ````` )
+* ````` / ````` ( `````AuthRoute`````)
    * ````` Signup Form `````    
 
   
-* ````` /login````` ( `````AuthRoute ````` )
+* ````` /login ````` ( `````AuthRoute````` )
    * ````` LoginPage ````` 
        * ````` LoginForm `````
 
-* ````` /browse````` (````` ProtectedRoute `````)
+* ````` /browse ````` (````` ProtectedRoute`````)
    * ````` NavBar `````
    * ````` AutoPlayer `````
    * ````` BrandList `````
@@ -15,17 +15,21 @@
            * ````` Movie `````
 
 * ````` /watchlist `````
+   * ````` NavBar `````
    * ````` watchlistMovies ````` 
-   
    * ````` AutoPlayer `````
 
 * ````` /movies/:movieId `````
    * ````` VideoPlayer `````
 
 * ````` /brand/:brandId `````
+   * ````` NavBar `````
+   * ````` AutoPlayer `````
    * ````` moviesByBrand `````
 
 * ````` /user/:userId ````` 
+   * ````` NavBar ````` 
    * ````` Username `````
-   * ````` ProfileImage `````   
+   * ````` ProfileImage ````` 
+     
    
