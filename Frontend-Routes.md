@@ -5,7 +5,7 @@
   
 * ````` /login````` ( `````AuthRoute ````` )
    * ````` LoginPage ````` 
-       * ````` LoginForm ````
+       * ````` LoginForm `````
 
 * ````` /browse````` (````` ProtectedRoute `````)
    * ````` NavBar `````
