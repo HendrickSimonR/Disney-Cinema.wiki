@@ -9,6 +9,10 @@
 
 * ````` /browse````` (````` ProtectedRoute `````)
    * ````` NavBar `````
+   * ````` AutoPlayer `````
+   * ````` BrandList `````
+       * ````` MovieList `````
+           * ````` Movie `````
 
 * ````` /watchlist `````
    * ````` watchlistMovies ````` 
