@@ -1,13 +1,13 @@
 
-* ````` / ````` ( `````AuthRoute`````)
+* ````` / ````` (`````AuthRoute`````)
    * ````` Signup Form `````    
 
   
-* ````` /login ````` ( `````AuthRoute````` )
+* ````` /login ````` (`````AuthRoute`````)
    * ````` LoginPage ````` 
        * ````` LoginForm `````
 
-* ````` /browse ````` (````` ProtectedRoute`````)
+* ````` /browse ````` (`````ProtectedRoute`````)
    * ````` NavBar `````
    * ````` AutoPlayer `````
    * ````` BrandList `````
@@ -16,8 +16,8 @@
 
 * ````` /watchlist `````
    * ````` NavBar `````
-   * ````` watchlistMovies ````` 
    * ````` AutoPlayer `````
+   * ````` watchlistMovies `````    
 
 * ````` /movies/:movieId `````
    * ````` VideoPlayer `````
