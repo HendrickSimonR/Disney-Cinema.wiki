@@ -9,7 +9,7 @@
 | `created_at` | datetime  | not null  |
 | `updated_at`  | datetime  |  not null 
 
-* `has_many` movies `through` `watchlist_movies`
+* `has_many` `movies` `through` `watchlist_movies`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
@@ -55,6 +55,7 @@
 | `updated_at`  | datetime  | not null  | 
 
 * `belongs_to user`
+* `belongs_to movie`
 * index on `movie_id`
 * index on `[user_id, movie_id], unique: true`
 * `user_id` references `users`
