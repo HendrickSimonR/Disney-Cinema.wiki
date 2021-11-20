@@ -9,7 +9,7 @@
 | `created_at` | datetime  | not null  |
 | `updated_at`  | datetime  |  not null 
 
-* `has_one watchlist`
+* `has_many` movies `through` `watchlist_movies`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
