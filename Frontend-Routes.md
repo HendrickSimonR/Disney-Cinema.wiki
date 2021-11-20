@@ -4,21 +4,22 @@
        * ````` LoginForm `````    
 
    * ````` Signup Link `````    
-       * ````` /signup ````` ( `````AuthRoute ````` )
-           * ````` Signup Form `````    
+* ````` /signup ````` ( `````AuthRoute ````` )
+   * ````` Signup Form `````    
 
 * ````` /browse````` (````` ProtectedRoute `````)
    * ````` NavBar `````
-      * ````` /watchlist `````
-          * ````` watchlistMovies ````` 
+
+* ````` /watchlist `````
+   * ````` watchlistMovies ````` 
    
    * ````` AutoPlayer `````
 
-   * ````` /movies/:movieId `````
-      * ````` VideoPlayer `````
+* ````` /movies/:movieId `````
+   * ````` VideoPlayer `````
 
-   * ````` /brand/:brandId `````
-      * ````` moviesByBrand `````
+* ````` /brand/:brandId `````
+   * ````` moviesByBrand `````
 
 * ````` /user/:userId ````` 
    * ````` Username `````
