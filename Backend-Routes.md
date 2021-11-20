@@ -19,6 +19,6 @@
 * `GET /api/brand/:id` → `Api::BrandsController#show` - returns movies in given brand
 
 ### `watchlist_movies`
-* `GET /api/users/:id/watchlist_movies` → `Api::WatchlistMoviesController#show` - returns movies saved by the current user 
-* `POST /api/users/:id/watchlist_movies` → `Api::WatchlistMoviesController#create` - adds a movie to the current user's watchlist 
-* `DELETE /api/users/:id/watchlist_movies` → `Api::WatchlistMoviesController#destroy` - removes movie from current user's watchlist 
+* `GET /api/users/:user_id/watchlist_movies` → `Api::WatchlistMoviesController#show` - returns movies saved by the current user 
+* `POST /api/users/:user_id/watchlist_movies` → `Api::WatchlistMoviesController#create` - adds a movie to the current user's watchlist 
+* `DELETE /api/users/:user_id/watchlist_movies` → `Api::WatchlistMoviesController#destroy` - removes movie from current user's watchlist 
