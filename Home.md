@@ -1,5 +1,7 @@
 ## Welcome to the DisFlix wiki!
 
+[Disney Cinema](https://disney-cinema.herokuapp.com/)
+
 This website is a clone of Netflix, but Disney-themed!
 
 ###  [DisFlix Website](disneyplus.com)
