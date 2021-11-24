@@ -30,6 +30,9 @@ DisFlix is a Netflix clone incorporating elements from the Disney Plus user inte
 
 ## BONUS FEATURES
 
+### Choose Profile page
+* User will be able to choose what profile is accessing the app
+
 ### Dashboard and Profile
 * Users have a private dashboard of their information, where they can update their username, password, and profile picture
 
